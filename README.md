@@ -21,7 +21,7 @@ This component demonstrates the power of CSS Flexbox and Media Queries to create
 ✅ CSS3: Custom styling, layout positioning, and Responsive Design.
 
 🚀 Live Demo
-View Live Project Here []
+View Live Project Here [https://kfc-responsive-card-ui.vercel.app/]
 
 📸 Project Showcase
 🖥️ Desktop & Code Preview
